@@ -1,7 +1,7 @@
 ﻿# DisplayDiag repository path mappings. Relative to this repository root.
-SDK_ROOT=../../SDK
+SDK_ROOT=../../Core/SDK
 LIBRARIES_ROOT=../../Libraries
-CONTRACT_ROOT=../../Contract
+CONTRACT_ROOT=../../Core/Contract
 DEVKIT_ROOT=../../../DevKit
 ARTIFACTS_ROOT=../../../Artifacts/Modules/DisplayDiag
 ZIG_ROOT=Toolchains/Zig
